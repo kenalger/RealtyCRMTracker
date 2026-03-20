@@ -1,0 +1,6 @@
+@RealtyCRMAPI_HostAddress = http://localhost:5186
+
+GET {{RealtyCRMAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
